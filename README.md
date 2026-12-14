@@ -1,5 +1,7 @@
 # Personal Finance Dashboard
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A personal finance dashboard built with Python and Streamlit. It imports bank transactions, categorizes them using keyword rules, and presents income, spending, and net balance insights through interactive Plotly charts.
 
 ## Quick Documentation
@@ -8,8 +10,6 @@ A personal finance dashboard built with Python and Streamlit. It imports bank tr
 - [Transaction CSV format](docs/DATA_FORMAT.md)
 
 ## Screenshots
-
-> Add screenshots to `docs/images/` and replace the placeholders below.
 
 ### Dashboard overview
 
@@ -53,7 +53,7 @@ financial-dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone [<repository-url>](https://github.com/AbdelilahBKM/FINANCIAL-DASHBOARD.git)
+git clone https://github.com/AbdelilahBKM/FINANCIAL-DASHBOARD.git
 cd financial-dashboard
 ```
 
@@ -120,4 +120,4 @@ RULES = {
 
 ## License
 
-Add your chosen license here.
+This project is open source and licensed under the [MIT License](LICENSE).
